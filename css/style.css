@@ -1,0 +1,297 @@
+/* bagin boduy */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+/* bagian utma */
+.bagianbagian {
+    width: 100%;
+    padding: 72px 0;
+    background: orange;
+}
+.semua-bagian,.semua-toilet {
+    display: flex;
+    align-items: center;
+    gap: 56px;
+    max-width: 1220px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.bagian-text{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+.gambar-utm {
+    flex: 1;
+}
+
+.tombol-aksi {
+    margin-top: 24px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+}
+
+/* hiyasan 1 */
+
+.utm1 {
+    font-size: small;
+    font-weight: 1000;
+}
+
+.utm2,.ambatukam,.pass {
+    font-size: 50px;
+}
+
+.utm3 {
+    font-weight: 500;
+}
+
+.gmbr1 {
+    width: 500px;
+    border-radius: 10px;
+}
+
+.tebal1{
+    font-weight: 800;
+}
+
+.enam{
+    width: 100px;
+    padding: 14px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    background-color: orangered;
+    color: aliceblue;
+}
+.tuju{
+    color: black;
+    text-decoration: none;
+}
+/* acara di buat oles siswa */
+
+.bagianbagian2,.iwak{
+    width: 100%;
+    padding: 72px 0;
+    background-color: rgb(255, 228, 179);
+}
+
+.semua-bagian1,.tempe,.hari-ini{
+    max-width: 1220px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.bagian1,.temp,.nyunya-nyunya{
+    margin-bottom: 36px;
+}
+
+.wadah-text,.semuaimg,.cuaxx{
+    display: flex;
+    gap: 24px;
+}
+
+.bagiantext1,.bagiantext2,.bagiantext3{
+   flex: 1; 
+   padding: 24px;
+   border-radius: 24px;
+   background-color: #fadd86;
+}
+
+.gmbr1,.gmbr2,.gmbr3 {
+    flex: 1;
+}
+
+.titut,.etitut{
+    flex: 1;
+    background-color: #fadd86;
+    border-radius: 15px;
+}
+
+/* rangkaian nya rangkaian acara */
+.alpa {
+  width: 100%;
+  padding: 80px 0;
+  background: rgb(255, 228, 179);
+}
+/* awal */
+.skibidi {
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: grid;
+  grid-template-columns: 1fr 1.35fr;
+  align-items: start;
+  gap: 64px;
+}
+
+/* --- kirii --- */
+.sigma h2 {
+  font-size: 2.3rem;
+  margin-bottom: 12px;
+}
+
+.sigma p {
+  font-size: 0.95rem;
+  margin-bottom: 24px;
+  opacity: 0.8;
+}
+
+.tombol-panjang {
+  display: block;
+  width: 100%;
+  padding: 14px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  text-align: left;
+  background: orangered;
+  color: aliceblue;
+}
+
+/* --- kkanan --- */
+.mewing {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+
+.jadwal {
+  display: grid;
+  grid-template-columns: 80px 1fr auto;
+  align-items: center;
+  gap: 16px;
+}
+
+.jam {
+  font-weight: 700;
+}
+
+.nama-acara {
+  font-weight: 700;
+}
+
+.pengisi {
+  text-align: right;
+  opacity: 0.75;
+}
+
+
+/* pengisi acara */
+.semuaimg img {
+    width: 400px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 16px;
+    display: block;
+    margin-bottom: 14px;
+}
+
+.semuaimg h3 {
+    margin: 0 0 6px 0;
+    font-size: 1.15rem;
+}
+
+.semuaimg p {
+    margin: 0;
+    font-size: 0.92rem;
+    opacity: 0.75;
+}
+
+/* kata penonoton tthan lalu */
+.kata-kata{
+    width: 100%;
+    padding: 72px 0;
+    background: rgb(182, 155, 83);
+}
+.contai{
+    display: flex;
+    align-items: center;
+    gap: 56px;
+    max-width: 1220px;
+    margin: 0 auto;
+    padding: 0 24px;
+    text-align: center;
+}
+
+/* daftar hadir disisni ok */
+.hadirini{
+    width: 100%;
+    padding: 80px 0;
+    background:rgb(255, 228, 179);
+}
+.wdaftar{
+    max-width: 1220px;
+    margin: 0 auto;
+    padding: 0 24px;
+    display: flex;
+    align-items: flex-start;
+    gap: 64px;
+}
+
+.dfk,.dfn{
+    flex: 1;
+}
+
+.dfk h2 {
+    font-size: 2.3rem;
+    margin: 0 0 12px 0;
+}
+
+.dfk p {
+    font-size: 0.95rem;
+    margin: 0 0 24px 0;
+    opacity: 0.8;
+}
+
+.tmb-wea{
+    display: inline-block;
+    padding: 13px 24px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 600;
+    background-color:  orangered;
+    color:aliceblue;
+}
+
+.ifogruba{
+    border-top: 1px solid rgba(128, 128, 128, 0.3);
+    border-bottom: 1px solid rgba(128, 128, 128, 0.3);
+    padding: 20px 0;
+    display: flex;
+    flex-direction: column;
+   gap: 20px;
+}
+.ifogbw{
+    padding-top: 20px;
+}
+
+.laifo{
+    display: block;
+    font-size: 0.85rem;
+    opacity: 0.65;
+    margin-bottom: 4px;
+}
+.isfo{
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+/* bagian akhir hitam */
+.akhir{
+    width: 100%;
+    padding: 72px 0;
+    background: black;
+    color: aliceblue;
+}
